@@ -1,6 +1,6 @@
 #✅ PART 4 — Create Website (Streamlit)
 
-Inside website/app.py, paste this:
+#Inside website/app.py, paste this:
 
 import streamlit as st
 import tensorflow as tf
